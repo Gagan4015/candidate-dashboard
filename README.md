@@ -4,9 +4,9 @@ A modern recruiter dashboard built using React that helps efficiently evaluate, 
 
 ---
 
-## Live Demo:
+## Live Demo: https://candidate-dash.netlify.app
 
-## Demo Video Link:
+## Demo Video Link: https://drive.google.com/file/d/1zAuq2eQYRt7U5ghR9KgYVWmKQK56M-Oe/view?usp=sharing
 
 ---
 
